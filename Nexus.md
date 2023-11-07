@@ -119,7 +119,7 @@ There are 3 settings which need to be configured:
     ```
 3. POM File: /path/to/pom.xml
 
-For example: Mvn-deploy-file.png
+    For example: ![mvn deploy file](https://github.com/eclipse-cbi/cbi/blob/main/images/Mvn-deploy-file.png)
 
 
 Note: You will also need to configure your settings file to use Deploy to [repo.eclipse.org](https://repo.eclipse.org) per instructions in the previous section for deploying artifacts.
