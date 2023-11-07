@@ -288,7 +288,7 @@ See [Services/Nexus](https://wiki.eclipse.org/Services/Nexus). :construction:
 -   [Maven plugins for signing
     artifacts](https://github.com/eclipse-cbi/org.eclipse.cbi/tree/main/maven-plugins)
 -   [On demand signing
-    tool](https://wiki.eclipse.org/IT_Infrastructure_Doc#Sign_my_Jar.2Fplugins.2FWindows_exe.2FmacOS_App_files.3F) :construction:
+    tool](https://github.com/eclipse-cbi/cbi/wiki/Signing)
 
 ## Eclipse Platform / plugins specific tooling
 
