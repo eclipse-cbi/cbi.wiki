@@ -347,5 +347,5 @@ together") unlike a raw p2 mirror task. For more information see
 
 # Resources
 
--   [cbi-dev](https://dev.eclipse.org/mailman/listinfo/cbi-dev)
--   See our [Frequently Asked Question list](https://wiki.eclipse.org/CBI/FAQ) :construction: 
+-   [cbi-dev mailing list](https://dev.eclipse.org/mailman/listinfo/cbi-dev)
+-   See our [Frequently Asked Question list](https://github.com/eclipse-cbi/cbi/wiki/FAQ)
