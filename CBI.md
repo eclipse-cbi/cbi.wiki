@@ -28,7 +28,7 @@ expected to be available at all times, and rapid restoration can be
 expected in the event of an outage. Eclipse Strategic Members can
 contact Webmaster in certain cases of off-hours support.
 
-Please see [IT_SLA](IT_SLA "wikilink") for more information on the
+Please see [IT_SLA](https://wiki.eclipse.org/IT_SLA) :construction: for more information on the
 Eclipse Foundation IT Services SLA.
 
 # Security
@@ -48,8 +48,8 @@ We provide dedicated Jenkins instances to projects. See also
 [Jenkins](Jenkins "wikilink").
 
 Jenkins is a continuous integration (CI) server used on Eclipse
-Foundation servers for Eclipse projects as part of the [Common Build
-Infrastructure (CBI)](CBI "wikilink"). Jenkins instances are maintained
+Foundation servers for Eclipse projects as part of the **Common Build**
+**Infrastructure (CBI)**. Jenkins instances are maintained
 by the Eclipse Webmasters/Release Engineers.
 
 List of Jenkins Instances Per Project (JIPP):
@@ -155,7 +155,7 @@ level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php).
     </tr>
 </table>
 
-#### Windows and macOS agents
+#### Windows and macOS agents :construction:
 Note that Windows and macOS agents (shared and headless - not suitable to run UI tests) can be added to your Jenkins instance. In this case, each shared headless agent count for 1 resource packs. These agents have common dependencies like JDK, Maven, etc installed. If your build requires specific/special dependencies you might need to setup your own external build agent instead.
 
 #### Assigning Resource Packs to a Project
@@ -165,7 +165,7 @@ Foundation to Eclipse Projects they sponsor. Packs are assigned as a
 whole to a single project (i.e., can’t split Packs across multiple
 projects). A member can assign several packs to a single project.
 
-#### Important
+#### Important :construction:
 When asking for packs for your project, please ensure that project leads and your organization representatives are copied to the GitLab ticket. We require approval from project leads but assume immediate approval from organization representatives. We strongly advise you seek authorization internally to your organization before opening such a request though. Should conflictual requests arise, the organization representatives will be asked to actively arbitrate.
 
 To assign a pack to a project, please [file a
@@ -198,7 +198,7 @@ If an environment is not listed in the unsupported list, you can ask
 whether it can be supported by [opening a
 bug](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues).
 
-#### Third party build services (e.g., CircleCI) limitations
+#### Third party build services (e.g., CircleCI) limitations :construction:
 The Eclipse Foundation's IT Team is responsible for the credentials (OSSRH, SSH and GPG keys...) it creates for projects. Keeping track of where credentials are disseminated is crucial for security reasons. As long as we have no automation in place to set/update/remove credentials on 3rd party build services, we don't put any credential on such services. For instance, it means that you can't use them to publish to Maven Central, or to upload build results to download.eclipse.org.
 
 ## GitHub and Bot Accounts
@@ -276,19 +276,19 @@ reasons.
 In all cases, requests should be directed to the [GitLab
 HelpDesk](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues).
 
-#### DockerHub policy changes (March 2021)
+#### DockerHub policy changes (March 2021) :construction:
 DockerHub is currently changing its policy regarding the number of free members inside an organization. As such, the rules above will probably need to evolve in the near future. See https://www.eclipse.org/lists/eclipse.org-committers/msg01273.html and https://bugs.eclipse.org/559659 for details.
 
 ## Nexus/Maven repository
 
-See [Services/Nexus](Services/Nexus "wikilink").
+See [Services/Nexus](https://wiki.eclipse.org/Services/Nexus). :construction:
 
 ## Signing tool
 
 -   [Maven plugins for signing
     artifacts](https://github.com/eclipse-cbi/org.eclipse.cbi/tree/main/maven-plugins)
 -   [On demand signing
-    tool](IT_Infrastructure_Doc#Sign_my_Jar.2Fplugins.2FWindows_exe.2FmacOS_App_files.3F "wikilink")
+    tool](https://wiki.eclipse.org/IT_Infrastructure_Doc#Sign_my_Jar.2Fplugins.2FWindows_exe.2FmacOS_App_files.3F) :construction:
 
 ## Eclipse Platform / plugins specific tooling
 
@@ -325,7 +325,7 @@ usual feature.xml section:
       plugin="org.eclipse.help.base"
       license-feature="org.eclipse.license"
       license-feature-version="1.0.0.qualifier"/>
-....
+[...]
 ```
 
 ### p2 repo checks
@@ -336,16 +336,16 @@ check to correctness of p2 repositories. That is partially just
 so that repositories conform to the requirements of the Eclipse
 Simultaneous release (such as, that jars have correct "Provider names",
 licenses, etc.). For more information, see See [CBI/p2repoAnalyzers/Repo
-Reports](CBI/p2repoAnalyzers/Repo_Reports "wikilink").
+Reports](CBI/p2repoAnalyzers/Repo_Reports "wikilink"). :construction:
 
 ### p2 repo aggregator
 
 A tool to combine several p2 repositories. Among other things, it makes
 sure they all have consistent constraints (that is, can be "installed
 together") unlike a raw p2 mirror task. For more information see
-[CBI/aggregator](CBI/aggregator "wikilink").
+[CBI/aggregator](https://wiki.eclipse.org/CBI/p2repoAnalyzers/Repo_Reports). :construction:
 
 # Resources
 
 -   [cbi-dev](https://dev.eclipse.org/mailman/listinfo/cbi-dev)
--   See our [Frequently Asked Question list](CBI/FAQ "wikilink")
+-   See our [Frequently Asked Question list](https://wiki.eclipse.org/CBI/FAQ) :construction: 
