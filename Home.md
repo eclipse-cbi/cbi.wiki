@@ -283,7 +283,7 @@ DockerHub is currently changing its policy regarding the number of free members 
 
 ## Nexus/Maven repository
 
-See [Services/Nexus](https://github.com/eclipse-cbi/cbi/wiki/Nexus). :construction:
+See [Services/Nexus](https://github.com/eclipse-cbi/cbi/wiki/Nexus).
 
 ## Signing tool
 
@@ -296,7 +296,7 @@ See [Services/Nexus](https://github.com/eclipse-cbi/cbi/wiki/Nexus). :constructi
 
 ### CBI license bundle
 
-We offer a P2 repository containing the \`org.eclipse.license\` bundle
+We offer a P2 repository containing the `org.eclipse.license` bundle
 which is located at:
 
 * http://download.eclipse.org/cbi/updates/license/
