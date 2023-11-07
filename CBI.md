@@ -277,7 +277,7 @@ In all cases, requests should be directed to the [GitLab
 HelpDesk](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues).
 
 #### DockerHub policy changes (March 2021) :construction:
-DockerHub is currently changing its policy regarding the number of free members inside an organization. As such, the rules above will probably need to evolve in the near future. See https://www.eclipse.org/lists/eclipse.org-committers/msg01273.html and https://bugs.eclipse.org/559659 for details.
+DockerHub is currently changing its policy regarding the number of free members inside an organization. As such, the rules above will probably need to evolve in the near future. See https://www.eclipse.org/lists/eclipse.org-committers/msg01273.html and https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/473 for details.
 
 ## Nexus/Maven repository
 
