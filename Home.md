@@ -283,7 +283,7 @@ DockerHub is currently changing its policy regarding the number of free members 
 
 ## Nexus/Maven repository
 
-See [Services/Nexus](https://wiki.eclipse.org/Services/Nexus). :construction:
+See [Services/Nexus](https://github.com/eclipse-cbi/cbi/wiki/Nexus). :construction:
 
 ## Signing tool
 
