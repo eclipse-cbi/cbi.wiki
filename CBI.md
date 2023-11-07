@@ -297,7 +297,7 @@ See [Services/Nexus](Services/Nexus "wikilink").
 We offer a P2 repository containing the \`org.eclipse.license\` bundle
 which is located at:
 
-`   `[`http://download.eclipse.org/cbi/updates/license/`](http://download.eclipse.org/cbi/updates/license/)
+* http://download.eclipse.org/cbi/updates/license/
 
 This URL is a composite P2 repo containing the license bundle.
 
