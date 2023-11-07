@@ -1,5 +1,7 @@
 # Eclipse Nexus Instance
 
+This page provides information how to publish a Java project to the Nexus repository instance running at [repo.eclipse.org](https://repo.eclipse.org/). Readers are expected to be familiar with Maven concepts and Maven repository publishing. If this is not the case, we strongly suggest readers to first read the basics from [Sonatype's documentation](https://help.sonatype.com/repomanager2/concepts/an-example---maven-repository-format) and the [Apache Maven Deploy plugin](https://maven.apache.org/plugins/maven-deploy-plugin/deploy-mojo.html).
+
 The Eclipse Nexus instance is hosted at: https://repo.eclipse.org/
 
 This repository allows Eclipse projects to publish their build artifacts into a centralized repository hosted by EMO.
