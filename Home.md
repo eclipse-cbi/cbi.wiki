@@ -337,8 +337,7 @@ check to correctness of p2 repositories. That is partially just
 "correctness" in general (such as, that jars are signed, etc.) but more
 so that repositories conform to the requirements of the Eclipse
 Simultaneous release (such as, that jars have correct "Provider names",
-licenses, etc.). For more information, see See [CBI/p2repoAnalyzers/Repo
-Reports](CBI/p2repoAnalyzers/Repo_Reports "wikilink"). :construction:
+licenses, etc.). For more information, see https://github.com/eclipse-cbi/p2repo-analyzers/blob/main/README.md.
 
 ### p2 repo aggregator
 
