@@ -344,7 +344,7 @@ licenses, etc.). For more information, see https://github.com/eclipse-cbi/p2repo
 A tool to combine several p2 repositories. Among other things, it makes
 sure they all have consistent constraints (that is, can be "installed
 together") unlike a raw p2 mirror task. For more information see
-[CBI/aggregator](https://wiki.eclipse.org/CBI/p2repoAnalyzers/Repo_Reports). :construction:
+[CBI/aggregator](https://wiki.eclipse.org/CBI/aggregator). :construction:
 
 # Resources
 
