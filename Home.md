@@ -105,8 +105,8 @@ packs translate to Jenkins builds.
 | Agent type             | Linux (containerized, no root) |
 |------------------------|--------------------------------|
 | vCPU                   | 2 (burst to 4)                 |
-| RAM                    | 8GiB                           |
-| Disk                   | 50GB                           |
+| RAM                    | 8 GiB                          |
+| Disk                   | 50 GB                          |
 | External slave support | Yes                            |
 
 ## Dedicated Agent
@@ -114,8 +114,19 @@ packs translate to Jenkins builds.
 | Agent type | Linux/Windows/macOS (VMs) |
 |------------|---------------------------|
 | vCPU       | 4                         |
-| RAM        | 8GiB                      |
-| Disk       | 100GB                     |
+| RAM        | 8 GiB                     |
+| Disk       | 100 GB                    |
+
+## GitHub hosted large runner
+
+| Agent type | Linux                     |
+|------------|---------------------------|
+| vCPU       | 8                         |
+| RAM        | 32 GB                     |
+| Disk       | 300GB                     |
+| Minutes    | 2000*                     |
+
+*_GitHub action minutes for large GitHub runners are not covered by free minutes for public projects_
 
 #### Resource Packs Included in Membership
 
@@ -149,6 +160,14 @@ level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php).
     </tr>
     <tr>
         <td>Dedicated Agents</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>GitHub hosted large runners</td>
         <td>0</td>
         <td>0</td>
         <td>0</td>
