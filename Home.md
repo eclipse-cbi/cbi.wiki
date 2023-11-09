@@ -84,7 +84,8 @@ including the following:
     with the Foundation to get out of spec Virtual Server.
 -   Access to worldwide download mirrors
 
-#### Windows and macOS agents :construction:
+> [!NOTE]
+> **Windows and macOS agents** \
 Note that Windows and macOS agents (shared and headless - not suitable to run UI tests) can be added to your Jenkins instance. In this case, each shared headless agent count for 1 resource packs. These agents have common dependencies like JDK, Maven, etc installed. If your build requires specific/special dependencies you might need to setup your own external build agent instead.
 
 ### Additional Resources
@@ -183,20 +184,11 @@ level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php):
 
 Resource Packs are assigned by Member organizations of the Eclipse
 Foundation to Eclipse Projects they sponsor. Packs are assigned as a
-whole to a single project (i.e., can’t split Packs across multiple
+whole to a single project (i.e., we can’t split Packs across multiple
 projects). A member can assign several packs to a single project.
 
-<table style="background-color: red">
-<tr>
-<td>IMPORTANT</td>
-</tr>
-<tr>
-<td>text</td>
-<tr/>
-</table>
-
-#### Important :construction:
-When asking for packs for your project, please ensure that project leads and your organization representatives are copied to the GitLab ticket. We require approval from project leads but assume immediate approval from organization representatives. We strongly advise you seek authorization internally to your organization before opening such a request though. Should conflictual requests arise, the organization representatives will be asked to actively arbitrate.
+> [!IMPORTANT]
+> When asking for packs for your project, please ensure that project leads and your organization representatives are copied to the GitLab ticket. We require approval from project leads but assume immediate approval from organization representatives. We strongly advise you to seek authorization internally to your organization before opening such a request though. Should conflictual requests arise, the organization representatives will be asked to actively arbitrate.
 
 To assign a pack to a project, please [file a
 ticket](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues).
@@ -228,7 +220,9 @@ If an environment is not listed in the unsupported list, you can ask
 whether it can be supported by [opening a
 bug](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues).
 
-#### Third party build services (e.g., CircleCI) limitations :construction:
+
+> [!NOTE]
+> **Third party build services (e.g., CircleCI) limitations** \
 The Eclipse Foundation's IT Team is responsible for the credentials (OSSRH, SSH and GPG keys...) it creates for projects. Keeping track of where credentials are disseminated is crucial for security reasons. As long as we have no automation in place to set/update/remove credentials on 3rd party build services, we don't put any credential on such services. For instance, it means that you can't use them to publish to Maven Central, or to upload build results to download.eclipse.org.
 
 ## GitHub and Bot Accounts
@@ -306,7 +300,8 @@ reasons.
 In all cases, requests should be directed to the [GitLab
 HelpDesk](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues).
 
-#### DockerHub policy changes (March 2021) :construction:
+> [!IMPORTANT]
+> **DockerHub policy changes (March 2021)** \
 DockerHub is currently changing its policy regarding the number of free members inside an organization. As such, the rules above will probably need to evolve in the near future. See https://www.eclipse.org/lists/eclipse.org-committers/msg01273.html and https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/473 for details.
 
 ## Nexus/Maven repository
