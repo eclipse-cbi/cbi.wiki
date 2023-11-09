@@ -87,7 +87,7 @@ including the following:
 #### Windows and macOS agents :construction:
 Note that Windows and macOS agents (shared and headless - not suitable to run UI tests) can be added to your Jenkins instance. In this case, each shared headless agent count for 1 resource packs. These agents have common dependencies like JDK, Maven, etc installed. If your build requires specific/special dependencies you might need to setup your own external build agent instead.
 
-### Additional Resource Packs
+### Additional Resources
 
 Each Eclipse Project has access to one Resources Pack for building. For
 some projects, that may not be enough. Projects sponsored by [Eclipse
@@ -103,7 +103,7 @@ packs translate to Jenkins builds.
 -   Enterprise and Strategic members can engage with the Foundation to
     acquire additional Packs.
 
-## Resource Pack
+#### Resource Pack
 
 | Agent type             | Linux (containerized, no root) |
 |------------------------|--------------------------------|
@@ -112,7 +112,7 @@ packs translate to Jenkins builds.
 | Disk                   | 50 GB                          |
 | External slave support | Yes                            |
 
-## Dedicated Agent
+#### Dedicated Agent
 
 | Agent type | Linux/Windows/macOS (VMs) |
 |------------|---------------------------|
@@ -120,7 +120,7 @@ packs translate to Jenkins builds.
 | RAM        | 8 GiB                     |
 | Disk       | 100 GB                    |
 
-## GitHub hosted large runner
+#### GitHub hosted large runner
 
 | Agent type | Linux                     |
 |------------|---------------------------|
@@ -137,7 +137,7 @@ packs translate to Jenkins builds.
 
 Eclipse Foundation Member Organizations have access to Resource Packs
 based on their [membership
-level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php).
+level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php):
 
 <table>
     <tr>
@@ -185,6 +185,15 @@ Resource Packs are assigned by Member organizations of the Eclipse
 Foundation to Eclipse Projects they sponsor. Packs are assigned as a
 whole to a single project (i.e., can’t split Packs across multiple
 projects). A member can assign several packs to a single project.
+
+<table style="background-color: red">
+<tr>
+<td>IMPORTANT</td>
+</tr>
+<tr>
+<td>text</td>
+<tr/>
+</table>
 
 #### Important :construction:
 When asking for packs for your project, please ensure that project leads and your organization representatives are copied to the GitLab ticket. We require approval from project leads but assume immediate approval from organization representatives. We strongly advise you seek authorization internally to your organization before opening such a request though. Should conflictual requests arise, the organization representatives will be asked to actively arbitrate.
