@@ -84,6 +84,9 @@ including the following:
     with the Foundation to get out of spec Virtual Server.
 -   Access to worldwide download mirrors
 
+#### Windows and macOS agents :construction:
+Note that Windows and macOS agents (shared and headless - not suitable to run UI tests) can be added to your Jenkins instance. In this case, each shared headless agent count for 1 resource packs. These agents have common dependencies like JDK, Maven, etc installed. If your build requires specific/special dependencies you might need to setup your own external build agent instead.
+
 ### Additional Resource Packs
 
 Each Eclipse Project has access to one Resources Pack for building. For
@@ -128,13 +131,13 @@ packs translate to Jenkins builds.
 
 *_GitHub action minutes for large GitHub runners are not covered by free minutes for public projects_
 
-#### Resource Packs Included in Membership
+## Membership Level and Resource Packs
+
+### Resource Packs Included in Membership
 
 Eclipse Foundation Member Organizations have access to Resource Packs
 based on their [membership
 level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php).
-
-## Membership Level and Resource Packs
 
 <table>
     <tr>
@@ -176,10 +179,7 @@ level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php).
     </tr>
 </table>
 
-#### Windows and macOS agents :construction:
-Note that Windows and macOS agents (shared and headless - not suitable to run UI tests) can be added to your Jenkins instance. In this case, each shared headless agent count for 1 resource packs. These agents have common dependencies like JDK, Maven, etc installed. If your build requires specific/special dependencies you might need to setup your own external build agent instead.
-
-#### Assigning Resource Packs to a Project
+### Assigning Resource Packs to a Project
 
 Resource Packs are assigned by Member organizations of the Eclipse
 Foundation to Eclipse Projects they sponsor. Packs are assigned as a
