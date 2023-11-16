@@ -90,14 +90,9 @@ Note that Windows and macOS agents (shared and headless - not suitable to run UI
 
 ### Additional Resources
 
-Each Eclipse Project has access to one Resources Pack for building. For
-some projects, that may not be enough. Projects sponsored by [Eclipse
-Membership](https://www.eclipse.org/membership/exploreMembership.php)
-(via Project Lead) have additional Packs, based on [membership
-level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php).
-These Packs can be allocated to projects. See the [Jenkins wiki
-page](Jenkins#About_resource_packs_and_quotas "wikilink") to see how
-packs translate to Jenkins builds.
+Each Eclipse Project has access to one Resource Pack for building. For some projects, that may not be enough. Projects sponsored by [Eclipse
+Membership](https://www.eclipse.org/membership/exploreMembership.php) (via Project Lead) have additional resources (like resource packs, dedicated agents or GitHub hosted large runners), based on [membership level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php).
+These additional resources can be allocated to projects. See the [Jenkins wiki page](https://wiki.eclipse.org/Jenkins) :construction: to see how packs translate to Jenkins builds.
 
 -   Some resources are only available to [Enterprise and Strategic
     members](https://www.eclipse.org/membership/become_a_member/membershipTypes.php).
@@ -132,12 +127,11 @@ packs translate to Jenkins builds.
 
 *_GitHub action minutes for large GitHub runners are not covered by free minutes for public projects_
 
-## Membership Level and Resource Packs
+## Membership Level and additional resources
 
-### Resource Packs Included in Membership
+### Additional Resources Included in Membership
 
-Eclipse Foundation Member Organizations have access to Resource Packs
-based on their [membership
+Eclipse Foundation Member Organizations have access to additional resources based on their [membership
 level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php):
 
 <table>
@@ -180,28 +174,24 @@ level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php):
     </tr>
 </table>
 
-### Assigning Resource Packs to a Project
+### Assigning Additional Resources to a Project
 
-Resource Packs are assigned by Member organizations of the Eclipse
-Foundation to Eclipse Projects they sponsor. Packs are assigned as a
-whole to a single project (i.e., we can’t split Packs across multiple
-projects). A member can assign several packs to a single project.
+Additional resources (resource packs/dedicated agents/GitHub hosted large runners) are assigned by Member organizations of the Eclipse
+Foundation to Eclipse Projects they sponsor. Those resources are assigned as a whole to a single project (i.e., we can’t split resources across multiple projects). A member can assign several resources to a single project.
 
 > [!IMPORTANT]
-> When asking for packs for your project, please ensure that project leads and your organization representatives are copied to the GitLab ticket. We require approval from project leads but assume immediate approval from organization representatives. We strongly advise you to seek authorization internally to your organization before opening such a request though. Should conflictual requests arise, the organization representatives will be asked to actively arbitrate.
+> When asking for additional resources for your project, please ensure that project leads and your organization representatives are copied to the GitLab ticket. We require approval from project leads but assume immediate approval from organization representatives. We strongly advise you to seek authorization internally to your organization before opening such a request though. Should conflictual requests arise, the organization representatives will be asked to actively arbitrate.
 
-To assign a pack to a project, please [file a
-ticket](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues).
+To assign additional resources to a project, please [file a ticket](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues).
 
-*By default, resource packs are assigned build agents. In some cases, it
-may be required to scale up the Jenkins master. In such case, we can
+*By default, resource packs are assigned build agents. In some cases, it may be required to scale up the Jenkins master. In such case, we can
 allocate resource packs to the master instance.*
 
 #### Sponsored Projects
 
 We maintain a public [API of sponsored
 projects](https://api.eclipse.org/cbi/sponsorships). Organizations can
-check how many Resource Packs they have left for project sponsoring on
+check how many resource packs/dedicated agents they have left for project sponsoring on
 the [membership portal](https://membership.eclipse.org/portal/login).
 
 ## CI Environment (Third-party)
