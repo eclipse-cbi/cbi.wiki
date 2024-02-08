@@ -113,7 +113,7 @@ These additional resources can be allocated to projects. See the [Jenkins wiki p
 | Agent type | Linux/Windows/macOS (VMs) |
 |------------|---------------------------|
 | vCPU       | 4                         |
-| RAM        | 8 GiB                     |
+| RAM        | 16 GB                     |
 | Disk       | 100 GB                    |
 
 #### GitHub hosted large runner
