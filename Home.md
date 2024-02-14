@@ -101,7 +101,7 @@ These additional resources can be allocated to projects. See the [Jenkins wiki p
 
 #### Resource Pack
 
-| Agent type             | Linux (containerized, no root) |
+| Agent type             | Linux (x64) (containerized, no root) |
 |------------------------|--------------------------------|
 | vCPU                   | 2 (burst to 4)                 |
 | RAM                    | 8 GiB                          |
@@ -110,7 +110,7 @@ These additional resources can be allocated to projects. See the [Jenkins wiki p
 
 #### Dedicated Agent
 
-| Agent type | Linux/Windows/macOS (VMs) |
+| Agent type | Linux (x64)/Windows (x64)/macOS (Apple silicon) (VMs) |
 |------------|---------------------------|
 | vCPU       | 4                         |
 | RAM        | 16 GB                     |
@@ -118,7 +118,7 @@ These additional resources can be allocated to projects. See the [Jenkins wiki p
 
 #### GitHub hosted large runner
 
-| Agent type | Linux                     |
+| Agent type | Linux (x64)                |
 |------------|---------------------------|
 | vCPU       | 8                         |
 | RAM        | 32 GB                     |
