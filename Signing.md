@@ -22,7 +22,7 @@ As signing an Eclipse project is only available from an Eclipse Jenkins server, 
          </plugins>
        </build>
      </profile>
-   </profiles> 
+   </profiles>
 ```
 
 The profile can then be activated in the Jenkins build via the -P argument.
@@ -98,7 +98,7 @@ To sign the macOS executables use the
            <signFiles>
              <signFile>${project.build.directory}/products/${product-folder}/macosx/cocoa/x86_64/Eclipse.app</signFile>
            </signFiles>
-           <timeoutMillis>300000</timeoutMillis> 
+           <timeoutMillis>300000</timeoutMillis>
            <continueOnFail>${macSigner.forceContinue}</continueOnFail>
            <entitlements>${project.basedir}/application.entitlement</entitlements>
          </configuration>
@@ -132,7 +132,7 @@ can be used.
          <configuration>
            <source>${project.build.directory}/products/${product-id}-macosx.cocoa.x86_64.tar.gz</source>
            <continueOnFail>true</continueOnFail>
-           <timeoutMillis>600000</timeoutMillis> 
+           <timeoutMillis>600000</timeoutMillis>
            <continueOnFail>${macSigner.forceContinue}</continueOnFail>
            <sign>true</sign>
          </configuration>
@@ -156,29 +156,29 @@ Jenkins job similar to the following snippet:
 PRODUCT_ID=...
 BUILD_DIR="${WORKSPACE}/${PRODUCT_ID}/target/products/"
 DMG=${PRODUCT_ID}-macosx.cocoa.x86_64.dmg
-   
+
 pushd $BUILD_DIR
-   
+
 PRIMARY_BUNDLE_ID="app-bundle"
-   
+
 RESPONSE=$(curl -s -X POST -F file=@${DMG} -F 'options={"primaryBundleId": "'${PRIMARY_BUNDLE_ID}'", "staple": true};type=application/json' https://cbi.eclipse.org/macos/xcrun/notarize)
-     
+
 UUID=$(echo $RESPONSE | grep -Po '"uuid"\s*:\s*"\K[^"]+')
 STATUS=$(echo $RESPONSE | grep -Po '"status"\s*:\s*"\K[^"]+')
-   
+
 while [[ ${STATUS} == 'IN_PROGRESS' ]]; do
   sleep 1m
   RESPONSE=$(curl -s [https://cbi.eclipse.org/macos/xcrun/${UUID}/status](https://cbi.eclipse.org/macos/xcrun/$%7BUUID%7D/status))
   STATUS=$(echo $RESPONSE | grep -Po '"status"\s*:\s*"\K[^"]+')
 done
-   
+
 if [[ ${STATUS} != 'COMPLETE' ]]; then
   echo "Notarization failed: ${RESPONSE}"
   exit 1
 fi
-   
+
 rm "${DMG}"
-   
+
 curl -JO [https://cbi.eclipse.org/macos/xcrun/${UUID}/download](https://cbi.eclipse.org/macos/xcrun/$%7BUUID%7D/download)
 popd
 ```
@@ -253,7 +253,7 @@ curl -o signed.zip -F file=@unsigned.zip https://cbi.eclipse.org/macos/codesign/
 ```
 
 ```
-# If you need to set entitlements on your app / binary (see https://developer.apple.com/documentation/security/hardened_runtime?preferredLanguage=occ for details), 
+# If you need to set entitlements on your app / binary (see https://developer.apple.com/documentation/security/hardened_runtime?preferredLanguage=occ for details),
 # add an `entitlements` part to the request like below
 curl -o signed.zip -F file=@unsigned.zip -F entitlements=@file.entitlements https://cbi.eclipse.org/macos/codesign/sign
 ```
@@ -294,7 +294,7 @@ it can be deployed on Central. As you hinted, JAR signing has to be done
 before the GPG signing, since doing it the other way around would break
 the GPG signature.
 
-So you first have to sign your JAR file with the Eclipse Fdn
+So you first have to sign your JAR file with the Eclipse Foundation
 certificate, either using the Maven plugin from CBI, the command line
 utility, or the signing web service – see above. Once you have your
 signed JAR, you can GPG sign it and stage it on Central like this:
