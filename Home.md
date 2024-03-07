@@ -30,7 +30,7 @@ expected to be available at all times, and rapid restoration can be
 expected in the event of an outage. Eclipse Strategic Members can
 contact Webmaster in certain cases of off-hours support.
 
-Please see [IT_SLA](https://wiki.eclipse.org/IT_SLA) :construction: for more information on the
+Please see [IT_SLA](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/wikis/IT_SLA) for more information on the
 Eclipse Foundation IT Services SLA.
 
 # Security
