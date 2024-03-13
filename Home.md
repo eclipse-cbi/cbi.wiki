@@ -106,11 +106,10 @@ These additional resources can be allocated to projects. See the [Jenkins wiki p
 | vCPU                   | 2 (burst to 4)                 |
 | RAM                    | 8 GiB                          |
 | Disk                   | 50 GB                          |
-| External slave support | Yes                            |
 
 #### Dedicated Agent
 
-| Agent type | Linux (x64)/Windows (x64)/macOS (Apple silicon) (VMs) |
+| Agent type | Linux (x64) / Windows (x64) / macOS (Apple silicon) (VMs) |
 |------------|---------------------------|
 | vCPU       | 4                         |
 | RAM        | 16 GB                     |
