@@ -195,7 +195,7 @@ the [membership portal](https://membership.eclipse.org/portal/login).
 
 ## CI Environment (Third-party)
 
-If you host your Eclipse project git repository at GitHub, we also
+If you host your Eclipse project Git repository at GitHub, we also
 support some third-party services:
 
 -   *[CircleCI](https://circleci.com/)*.
