@@ -169,9 +169,9 @@ You can find many template [here](https://docs.gitlab.com/ee/ci/examples/#cicd-t
 * [Build container image (buildkit)](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#build-container-image-buildkit)
 * [Publish to projects-storage (download.eclipse.org)](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#publish-to-projects-storage-downloadeclipseorg)
 
-## Request and Allocation Process for Runners (Resource pack)
+### Request and Allocation Process for Runners (Resource pack)
 
-### Allocating Resource Packs
+#### Allocating Resource Packs
 
 Each Eclipse Project has access to one Resources Pack for building by default. 
 
@@ -180,7 +180,7 @@ For some projects, that may not be enough. Projects sponsored by Eclipse Members
 * Some resources are only available to Enterprise and Strategic members.
 * Enterprise and Strategic members can engage with the Foundation to acquire additional Packs.
 
-### Resource pack configuration
+#### Resource pack configuration
 
 Considering the microservice aspect in the execution of GitLab CI pipelines, where the aim is to have dedicated jobs for different kind of tasks and thus to have a large number of jobs running in parallel to execute a pipeline.
 
@@ -206,7 +206,7 @@ NOTE:
 * 1 advance per resource pack
 * 1 expert every 2 resources pack
 
-### Dedicated Agent
+#### Dedicated Agent
 
 | Agent type | Linux/Windows/macOS (VMs) |
 |------------|---------------------------|
@@ -214,7 +214,7 @@ NOTE:
 | RAM 	| 8GiB |
 | Disk 	| 100GB | 
 
-### Resource Packs Included in Membership
+#### Resource Packs Included in Membership
 
 |	| Associate / Contributing <br/> [€0, €15k] | Associate / Contributing <br/> [€15k, €20k] | Associate / Contributing <br/> [€25k, €50k] | Strategic <br/>	[€50k, €100k] |	Strategic <br/> [€100k, €500k] |
 |-|-------------------------------------------|---------------------------------------------|---------------------------------------------|-------------------------------|--------------------------------|
@@ -234,9 +234,6 @@ By default, resource packs are assigned build agents. In some cases, it may be r
 Sponsored Projects
 
 A public [API of sponsored projects](https://api.eclipse.org/cbi/sponsorships) is accessible. Organizations can check how many Resource Packs they have left for project sponsoring on the [membership portal](https://membership.eclipse.org/portal/login). 
-
-
-
 
 ## Membership Level and additional resources
 
