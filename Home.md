@@ -44,7 +44,7 @@ https://github.com/eclipse-cbi/best-practices/blob/main/software-supply-chain/os
 
 # Provided Services
 
-## CI Environment (Jenkins)
+## Jenkins CI Environment
 
 We provide dedicated Jenkins instances to projects. See also
 [Jenkins](Jenkins "wikilink").
@@ -125,6 +125,118 @@ These additional resources can be allocated to projects. See the [Jenkins wiki p
 | Minutes    | 2000*                     |
 
 *_GitHub action minutes for large GitHub runners are not covered by free minutes for public projects_
+
+## Gitlab Runners
+
+We provide dedicated gitlab runners to projects.
+
+### Request a runner
+
+Runner can be requested by filling a ticket on the [helpdesk](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/new).
+Please ensure your project lead approved with a +1 the request.
+
+### First integration
+
+Create your first .gitlab-ci.yml file in your project.
+
+```yaml
+default:
+  tags:
+    - origin:eclipse # allow to target eclipse runner
+
+stages:
+  - build  
+
+my_build_job: 
+  stage: build
+  script:
+    - echo "example job 1"
+```
+
+
+You can find many template [here](https://docs.gitlab.com/ee/ci/examples/#cicd-templates)
+
+### Provided Services
+
+* [Pipeline template: Basic features](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#pipeline-template-basic-features)
+* [Pipeline template: Auto Devops](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#pipeline-template-auto-devops)
+* [Pipeline template: Full feature](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#pipeline-template-full-feature)
+* [Dockerhub publication](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#dockerhub-publication)
+* [Nexus: repo.eclipse.org](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#nexus-repoeclipseorg)
+* [Signing tool](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#signing-tool)
+* [Supply Chain Security Best Practices](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#supply-chain-security-best-practices)
+* [Secret management](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#secret-management)
+* [Build container image (buildkit)](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#build-container-image-buildkit)
+* [Publish to projects-storage (download.eclipse.org)](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#publish-to-projects-storage-downloadeclipseorg)
+
+## Request and Allocation Process for Runners (Resource pack)
+
+### Allocating Resource Packs
+
+Each Eclipse Project has access to one Resources Pack for building by default. 
+
+For some projects, that may not be enough. Projects sponsored by Eclipse Membership (via Project Lead) have additional Packs, based on membership level. These Packs can be allocated to projects. 
+
+* Some resources are only available to Enterprise and Strategic members.
+* Enterprise and Strategic members can engage with the Foundation to acquire additional Packs.
+
+### Resource pack configuration
+
+Considering the microservice aspect in the execution of GitLab CI pipelines, where the aim is to have dedicated jobs for different kind of tasks and thus to have a large number of jobs running in parallel to execute a pipeline.
+
+As a consequence, three types of build containers are proposed with the following specifications: 
+
+| |Small	|Medium	|Large|
+|-|-------|-----------|------|
+|cpu req|250m	|1000m	|2000m|
+|cpu limit|500m	|2000m	|4000m|
+|mem|1024Mi	|4096Mi	|8192Mi|
+
+The distribution of concurrency is based on the resource pack specifications as follows:
+
+|# Resource packs	|1	|2	|3	|4	|5	|10|
+|-------------------|---|---|---|---|---|--|
+|Concurrent Small 	|3	|5	|7	|9	|11	|21|
+|Concurrent Medium	|1	|2	|3	|4	|5	|10|
+|Concurrent Large	|0	|0	|1	|1	|2	|5 |
+|max concurrency	|4	|7	|11	|14	|18	|36|
+
+NOTE:
+* 2 basics per resource pack starting from 3
+* 1 advance per resource pack
+* 1 expert every 2 resources pack
+
+### Dedicated Agent
+
+| Agent type | Linux/Windows/macOS (VMs) |
+|------------|---------------------------|
+| vCPU 	| 4 |
+| RAM 	| 8GiB |
+| Disk 	| 100GB | 
+
+### Resource Packs Included in Membership
+
+|	| Associate / Contributing <br/> [€0, €15k] | Associate / Contributing <br/> [€15k, €20k] | Associate / Contributing <br/> [€25k, €50k] | Strategic <br/>	[€50k, €100k] |	Strategic <br/> [€100k, €500k] |
+|-|-------------------------------------------|---------------------------------------------|---------------------------------------------|-------------------------------|--------------------------------|
+| Resource packs | 1 | 2 | 3 | 5 | 10 |
+| Dedicated Agents | 0 | 0 | 0 | 0 | 2 | 
+
+
+## Assigning Resource Packs to a Project
+
+Resource Packs are assigned by Member organizations of the Eclipse Foundation to Eclipse Projects they sponsor. Packs are assigned as a whole to a single project (i.e., can’t split Packs across multiple projects). A member can assign several packs to a single project.
+
+Important: When asking for packs for your project, please ensure that project leads and your organization representatives are copied to the GitLab ticket. We require approval from project leads but assume immediate approval from organization representatives. We strongly advise you seek authorization internally to your organization before opening such a request though. Should conflictual requests arise, the organization representatives will be asked to actively arbitrate.
+
+To assign a pack to a project, please file a [ticket](https://gitlab.eclipse.org/eclipsefdn/helpdesk)
+
+By default, resource packs are assigned build agents. In some cases, it may be required to scale up the Jenkins master. In such case, we can allocate resource packs to the master instance.
+Sponsored Projects
+
+A public [API of sponsored projects](https://api.eclipse.org/cbi/sponsorships) is accessible. Organizations can check how many Resource Packs they have left for project sponsoring on the [membership portal](https://membership.eclipse.org/portal/login). 
+
+
+
 
 ## Membership Level and additional resources
 
