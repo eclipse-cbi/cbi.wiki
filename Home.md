@@ -202,9 +202,9 @@ The distribution of concurrency is based on the resource pack specifications as 
 |max concurrency	|4	|7	|11	|14	|18	|36|
 
 NOTE:
-* 2 basics per resource pack starting from 3
-* 1 advance per resource pack
-* 1 expert every 2 resources pack
+* 2 Small per resource pack starting from 3
+* 1 Medium per resource pack
+* 1 Large every 2 resources pack
 
 #### Dedicated Agent
 
