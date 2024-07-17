@@ -31,7 +31,7 @@ The profile can then be activated in the Jenkins build via the -P argument.
 #### JAR signing
 
 Ensure that all created JAR files are correctly signed by using the
-[eclipse-jarsigner-plugin](https://www.eclipse.org/cbi/sitedocs/eclipse-jarsigner-plugin/plugin-info.html)
+[eclipse-jarsigner-plugin](https://eclipse-cbi.github.io/org.eclipse.cbi/eclipse-jarsigner-plugin/plugin-info.html)
 
 ```
    <plugin>
@@ -52,7 +52,7 @@ Ensure that all created JAR files are correctly signed by using the
 #### Windows signing
 
 To sign the Windows executables, use the
-[eclipse-winsigner-plugin](https://www.eclipse.org/cbi/sitedocs/eclipse-winsigner-plugin/plugin-info.html)
+[eclipse-winsigner-plugin](https://eclipse-cbi.github.io/org.eclipse.cbi/eclipse-winsigner-plugin/plugin-info.html)
 
 ```
    <plugin>
@@ -80,7 +80,7 @@ To sign the Windows executables, use the
 #### macOS signing
 
 To sign the macOS executables use the
-[eclipse-macsigner-plugin](https://www.eclipse.org/cbi/sitedocs/eclipse-macsigner-plugin/plugin-info.html)
+[eclipse-macsigner-plugin](https://eclipse-cbi.github.io/org.eclipse.cbi/eclipse-macsigner-plugin/plugin-info.html)
 
 ```
    <plugin>
@@ -115,7 +115,7 @@ The security guidelines for macOS application development requires the definitio
 macOS applications are typically published as .dmg files, which are
 containers that serve as installers with additional security information
 to avoid that the application gets tampered. To create a DMG file the
-[eclipse-dmg-packager](https://www.eclipse.org/cbi/sitedocs/eclipse-dmg-packager/plugin-info.html)
+[eclipse-dmg-packager](https://eclipse-cbi.github.io/org.eclipse.cbi/eclipse-dmg-packager/plugin-info.html)
 can be used.
 
 ```
@@ -213,7 +213,7 @@ Once 1.1.8 is released, the SNAPSHOTS repository is not needed anymore.
 The macOS notarization will only succeed if the dmg file signing is matching certain criteria (e.g. hardened runtime). The first Eclipse Platform version that includes the Eclipse Launcher and native libraries that match those criterias are included in 2019-09. For any previous versions the notarization will fail.
 
 For further information on the CBI Maven Plugins have a look at:
-<https://www.eclipse.org/cbi/sitedocs/>
+<https://eclipse-cbi.github.io/org.eclipse.cbi/>
 
 Note that these plugins use the web services in the background.
 
@@ -280,8 +280,8 @@ The web service only signs with Java 11 version of jarsigner.
 Using the web service to sign Mac and Windows applications is also easy
 from Tycho, see
 
-- [eclipse-macsigner-plugin](https://www.eclipse.org/cbi/sitedocs/eclipse-macsigner-plugin/plugin-info.html)
-- [eclipse-winsigner-plugin](https://www.eclipse.org/cbi/sitedocs/eclipse-winsigner-plugin/sign-mojo.html)
+- [eclipse-macsigner-plugin](https://eclipse-cbi.github.io/org.eclipse.cbi/eclipse-macsigner-plugin/plugin-info.html)
+- [eclipse-winsigner-plugin](https://eclipse-cbi.github.io/org.eclipse.cbi/eclipse-winsigner-plugin/sign-mojo.html)
 - [Sign your eclipse project](https://web.archive.org/web/20161105100753/http://www.codetrails.com:80/blog/sign-your-eclipse-project) (codetrails.com/archive.org)
 - [OS X application signing](https://dev.eclipse.org/mhonarc/lists/cbi-dev/msg01640.html) (cbi-dev mailing list)
 
