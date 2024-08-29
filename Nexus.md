@@ -10,7 +10,7 @@ Notes:
 
 * Snapshots older than 7-days are automatically removed on a weekly basis, with the minimum of 1 snapshot being retained.
 * All snapshots for a given GAV are automatically removed 14 days after release.
-* All snapshots not being not requested in the last 360 days will be automatically removed.
+* All snapshots not being requested in the last 360 days will be automatically removed.
 
 ## Getting a Nexus repository for your Project
 
