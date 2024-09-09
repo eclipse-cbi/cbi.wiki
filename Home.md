@@ -60,11 +60,7 @@ List of Jenkins Instances Per Project (JIPP):
 
 ### Requesting a JIPP instance
 
-Please [file a
-ticket](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues) to
-request your project's own instance. Please ensure your project lead can
-+1 the request. Please specify if you wish to grant write access to your
-download area and/or code repositories.
+Please file a [HelpDesk ticket](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/new) to request your project's own instance. Please ensure your project lead can +1 the request.
 
 ### What's provided?
 
