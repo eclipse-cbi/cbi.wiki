@@ -23,12 +23,11 @@ Primary goals of the CBI initiative are:
 -   Subscribe to cbi-dev here:
     <https://dev.eclipse.org/mailman/listinfo/cbi-dev>
 
-# Service Level Agreement (SLA)
+# Service Level Objectives (SLO)
 
-Most CBI services are *Tier 2 - Best Effort*, which means they are
-expected to be available at all times, and rapid restoration can be
-expected in the event of an outage. Eclipse Strategic Members can
-contact Webmaster in certain cases of off-hours support.
+Most CBI services are *Tier 2 - Best Effort*, which means that we will
+make a reasonable effort to restore service outside of support hours.
+Eclipse Strategic Members can contact Webmaster in certain cases of off-hours support.
 
 Please see [IT_SLA](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/wikis/IT_SLA) for more information on the
 Eclipse Foundation IT Services SLA.
