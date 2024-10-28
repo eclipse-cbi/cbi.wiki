@@ -81,7 +81,7 @@ including the following:
 
 > [!NOTE]
 > **Windows and macOS agents** \
-Note that Windows and macOS agents (shared and headless - not suitable to run UI tests) can be added to your Jenkins instance. In this case, each shared headless agent count for 1 resource packs. These agents have common dependencies like JDK, Maven, etc installed. If your build requires specific/special dependencies you might need to setup your own external build agent instead.
+Note that Windows and macOS agents (shared and headless - not suitable to run UI tests) can be added to your Jenkins instance. In this case, each shared headless agent counts for 1 resource pack. These agents have common dependencies like JDK, Maven, etc installed. If your build requires specific/special dependencies, you might need to set up your own external build agent instead.
 
 ### Additional Resources
 
@@ -123,7 +123,7 @@ These additional resources can be allocated to projects. See the [Jenkins wiki p
 
 ## Gitlab Runners
 
-We provide dedicated gitlab runners to projects.
+We provide dedicated GitLab runners to projects.
 
 ### Request a runner
 
@@ -132,7 +132,7 @@ Please ensure your project lead approved with a +1 the request.
 
 ### First integration
 
-Create your first .gitlab-ci.yml file in your project.
+Create your first `.gitlab-ci.yml` file in your project.
 
 ```yaml
 default:
@@ -149,7 +149,7 @@ my_build_job:
 ```
 
 
-You can find many template [here](https://docs.gitlab.com/ee/ci/examples/#cicd-templates)
+You can find many templates [here](https://docs.gitlab.com/ee/ci/examples/#cicd-templates)
 
 ### Provided Services
 
@@ -221,7 +221,7 @@ NOTE:
 
 Resource Packs are assigned by Member organizations of the Eclipse Foundation to Eclipse Projects they sponsor. Packs are assigned as a whole to a single project (i.e., can’t split Packs across multiple projects). A member can assign several packs to a single project.
 
-Important: When asking for packs for your project, please ensure that project leads and your organization representatives are copied to the GitLab ticket. We require approval from project leads but assume immediate approval from organization representatives. We strongly advise you seek authorization internally to your organization before opening such a request though. Should conflictual requests arise, the organization representatives will be asked to actively arbitrate.
+Important: When asking for packs for your project, please ensure that project leads and your organization representatives are copied to the GitLab ticket. We require approval from project leads but assume immediate approval from organization representatives. We strongly advise you seek authorization internally to your organization before opening such a request, though. Should conflictual requests arise, the organization representatives will be asked to actively arbitrate.
 
 To assign a pack to a project, please file a [ticket](https://gitlab.eclipse.org/eclipsefdn/helpdesk)
 
@@ -316,7 +316,7 @@ bug](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues).
 
 > [!NOTE]
 > **Third party build services (e.g., CircleCI) limitations** \
-The Eclipse Foundation's IT Team is responsible for the credentials (OSSRH, SSH and GPG keys...) it creates for projects. Keeping track of where credentials are disseminated is crucial for security reasons. As long as we have no automation in place to set/update/remove credentials on 3rd party build services, we don't put any credential on such services. For instance, it means that you can't use them to publish to Maven Central, or to upload build results to download.eclipse.org.
+The Eclipse Foundation's IT Team is responsible for the credentials (OSSRH, SSH and GPG keys...) it creates for projects. Monitoring where credentials are disseminated is crucial for security reasons. As long as we have no automation in place to set/update/remove credentials on 3rd party build services, we don't put any credential on such services. For instance, it means that you can't use them to publish to Maven Central, or to upload build results to download.eclipse.org.
 
 ## GitHub and Bot Accounts
 
@@ -333,7 +333,7 @@ permissions on repositories or organizations to any other bot account.
 
 ### Webhooks
 
-However, we can setup webhooks for you. We create webhooks that can
+However, we can set up webhooks for you. We create webhooks that can
 *only* receive the following events:
 
 -   Branch or tag creation (Branch or tag created)
@@ -376,13 +376,13 @@ be assigned temporarily.
 
 The Eclipse Foundation owns the
 [eclipse](https://hub.docker.com/u/eclipse) organization and a couple of
-other project specific organizations at <https://hub.docker.com>. You
+other project-specific organizations at <https://hub.docker.com>. You
 can ask to get a repository being created on one of these organizations.
 We will set permissions so that committers have write access to this
 repo (you will need to share your Docker Hub ID with us).
 
-You can also ask us to create a project specific organization. The
-organization name needs to follow the pattern *eclipse<projectname>*.
+You can also ask us to create a project-specific organization. The
+organization name needs to follow the pattern `eclipse<projectname>` (Docker Hub does not support dashes `-` in user or org names).
 
 Note that we don't grant admin permissions on any Eclipse Foundation
 owned organization. We recognize that this means that you will have to
@@ -405,7 +405,7 @@ See [Services/Nexus](https://github.com/eclipse-cbi/cbi/wiki/Nexus).
 
 -   [Maven plugins for signing
     artifacts](https://github.com/eclipse-cbi/org.eclipse.cbi/tree/main/maven-plugins)
--   [On demand signing
+-   [On-demand signing
     tool](https://github.com/eclipse-cbi/cbi/wiki/Signing)
 
 ## Eclipse Platform / plugins specific tooling
@@ -448,18 +448,18 @@ usual feature.xml section:
 
 ### p2 repo checks
 
-A set of "tests" which create reports or can be ran as unit tests that
+A set of "tests" which create reports or can be run as unit tests that
 check to correctness of p2 repositories. That is partially just
-"correctness" in general (such as, that jars are signed, etc.) but more
+"correctness" in general (such as that jars are signed, etc.) but more
 so that repositories conform to the requirements of the Eclipse
-Simultaneous release (such as, that jars have correct "Provider names",
+Simultaneous release (such as that jars have correct "Provider names",
 licenses, etc.). For more information, see https://github.com/eclipse-cbi/p2repo-analyzers/blob/main/README.md.
 
 ### p2 repo aggregator
 
 A tool to combine several p2 repositories. Among other things, it makes
-sure they all have consistent constraints (that is, can be "installed
-together") unlike a raw p2 mirror task. For more information see
+sure, they all have consistent constraints (that is, can be "installed
+together") unlike a raw p2 mirror task. For more information, see
 [CBI/aggregator](https://wiki.eclipse.org/CBI/aggregator). :construction:
 
 # Resources
