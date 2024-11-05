@@ -83,6 +83,10 @@ including the following:
 > **Windows and macOS agents** \
 Note that Windows and macOS agents (shared and headless - not suitable to run UI tests) can be added to your Jenkins instance. In this case, each shared headless agent counts for 1 resource pack. These agents have common dependencies like JDK, Maven, etc installed. If your build requires specific/special dependencies, you might need to set up your own external build agent instead.
 
+> [!NOTE]
+> **RISC-V agents** \
+Projects that want to build and test on RISC-V architecture can ask for access to one of our self-hosted RISC-V machines. Access is limited. You can find more info here: https://github.com/eclipse-cbi/jiro/wiki/Dedicated-build-agents
+
 ### Additional Resources
 
 Each Eclipse Project has access to one Resource Pack for building. For some projects, that may not be enough. Projects sponsored by [Eclipse
