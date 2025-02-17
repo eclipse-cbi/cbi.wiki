@@ -1,6 +1,6 @@
 # A new committer has been added to an Eclipse project, but does not have access to a project's GitHub repo. Why?
 
-Adding contributors/committers/project leads to GitHub teams is handled automatically by a sync script that runs every two hours and relies on information from PMI (projects.eclipse.org). We cannot add users manually.
+Adding contributors/committers/project leads to GitHub teams is handled automatically by a sync script that runs every two hours and relies on information from PMI (projects.eclipse.org). **We cannot add users manually**.
 
 Please check the following:
 
