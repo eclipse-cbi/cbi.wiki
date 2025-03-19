@@ -46,7 +46,7 @@ https://github.com/eclipse-cbi/best-practices/blob/main/software-supply-chain/os
 ## Jenkins CI Environment
 
 We provide dedicated Jenkins instances to projects. See also
-[Jenkins](Jenkins "wikilink").
+[Jenkins](https://github.com/eclipse-cbi/jiro/wiki).
 
 Jenkins is a continuous integration (CI) server used on Eclipse
 Foundation servers for Eclipse projects as part of the **Common Build**
