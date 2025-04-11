@@ -157,16 +157,16 @@ You can find many templates [here](https://docs.gitlab.com/ee/ci/examples/#cicd-
 
 ### Provided Services
 
-* [Pipeline template: Basic features](https://github.com/eclipse-cbi/cbi/wiki/Home#pipeline-template-basic-features)
-* [Pipeline template: Auto Devops](https://github.com/eclipse-cbi/cbi/wiki/Home#pipeline-template-auto-devops)
-* [Pipeline template: Full feature](https://github.com/eclipse-cbi/cbi/wiki/Home#pipeline-template-full-feature)
-* [Dockerhub publication](https://github.com/eclipse-cbi/cbi/wiki/Home#dockerhub-publication)
-* [Nexus: repo.eclipse.org](https://github.com/eclipse-cbi/cbi/wiki/Home#nexus-repoeclipseorg)
-* [Signing tool](https://github.com/eclipse-cbi/cbi/wiki/Home#signing-tool)
-* [Supply Chain Security Best Practices](https://github.com/eclipse-cbi/cbi/wiki/Home#supply-chain-security-best-practices)
-* [Secret management](https://github.com/eclipse-cbi/cbi/wiki/Home#secret-management)
-* [Build container image (buildkit)](https://github.com/eclipse-cbi/cbi/wiki/Home#build-container-image-buildkit)
-* [Publish to projects-storage (download.eclipse.org)](https://github.com/eclipse-cbi/cbi/wiki/Home#publish-to-projects-storage-downloadeclipseorg)
+* [Pipeline template: Basic features](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#pipeline-template-basic-features)
+* [Pipeline template: Auto Devops](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#pipeline-template-auto-devops)
+* [Pipeline template: Full feature](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#pipeline-template-full-feature)
+* [Dockerhub publication](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#dockerhub-publication)
+* [Nexus: repo.eclipse.org](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#nexus-repoeclipseorg)
+* [Signing tool](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#signing-tool)
+* [Supply Chain Security Best Practices](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#supply-chain-security-best-practices)
+* [Secret management](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#secret-management)
+* [Build container image (buildkit)](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#build-container-image-buildkit)
+* [Publish to projects-storage ([download.eclipse.org)](https://github.com/eclipse-cbi/cbi/wiki/Home#publish-to-projects-storage-downloadeclipseorg](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#publish-to-projects-storage-downloadeclipseorg))
 
 ### Request and Allocation Process for Runners (Resource pack)
 
