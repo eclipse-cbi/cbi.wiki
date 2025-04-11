@@ -157,16 +157,16 @@ You can find many templates [here](https://docs.gitlab.com/ee/ci/examples/#cicd-
 
 ### Provided Services
 
-* [Pipeline template: Basic features](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#pipeline-template-basic-features)
-* [Pipeline template: Auto Devops](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#pipeline-template-auto-devops)
-* [Pipeline template: Full feature](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#pipeline-template-full-feature)
-* [Dockerhub publication](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#dockerhub-publication)
-* [Nexus: repo.eclipse.org](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#nexus-repoeclipseorg)
-* [Signing tool](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#signing-tool)
-* [Supply Chain Security Best Practices](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#supply-chain-security-best-practices)
-* [Secret management](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#secret-management)
-* [Build container image (buildkit)](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#build-container-image-buildkit)
-* [Publish to projects-storage (download.eclipse.org)](https://github.com/eclipse-cbi/cbi/wiki/Home/_edit#publish-to-projects-storage-downloadeclipseorg)
+* [Pipeline template: Basic features](https://github.com/eclipse-cbi/cbi/wiki/Home#pipeline-template-basic-features)
+* [Pipeline template: Auto Devops](https://github.com/eclipse-cbi/cbi/wiki/Home#pipeline-template-auto-devops)
+* [Pipeline template: Full feature](https://github.com/eclipse-cbi/cbi/wiki/Home#pipeline-template-full-feature)
+* [Dockerhub publication](https://github.com/eclipse-cbi/cbi/wiki/Home#dockerhub-publication)
+* [Nexus: repo.eclipse.org](https://github.com/eclipse-cbi/cbi/wiki/Home#nexus-repoeclipseorg)
+* [Signing tool](https://github.com/eclipse-cbi/cbi/wiki/Home#signing-tool)
+* [Supply Chain Security Best Practices](https://github.com/eclipse-cbi/cbi/wiki/Home#supply-chain-security-best-practices)
+* [Secret management](https://github.com/eclipse-cbi/cbi/wiki/Home#secret-management)
+* [Build container image (buildkit)](https://github.com/eclipse-cbi/cbi/wiki/Home#build-container-image-buildkit)
+* [Publish to projects-storage (download.eclipse.org)](https://github.com/eclipse-cbi/cbi/wiki/Home#publish-to-projects-storage-downloadeclipseorg)
 
 ### Request and Allocation Process for Runners (Resource pack)
 
