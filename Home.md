@@ -166,7 +166,7 @@ You can find many templates [here](https://docs.gitlab.com/ee/ci/examples/#cicd-
 * [Supply Chain Security Best Practices](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#supply-chain-security-best-practices)
 * [Secret management](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#secret-management)
 * [Build container image (buildkit)](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#build-container-image-buildkit)
-* [Publish to projects-storage ([download.eclipse.org)](https://github.com/eclipse-cbi/cbi/wiki/Home#publish-to-projects-storage-downloadeclipseorg](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#publish-to-projects-storage-downloadeclipseorg))
+* [Publish to projects-storage (download.eclipse.org)](https://eclipse-cbi.github.io/cbi-website/gitlab-runner-service/#publish-to-projects-storage-downloadeclipseorg))
 
 ### Request and Allocation Process for Runners (Resource pack)
 
