@@ -1,7 +1,7 @@
-### Sign my Jar/plugins/Windows exe/macOS App files?
+### How can I sign my Jar/plugins/Windows exe/macOS App files?
 
 The Eclipse Foundation allows committers to sign JAR and some executable
-files on its behalf. Signing is done from any of the Jenkins servers.
+files on its behalf. Signing is done from your project's Jenkins servers.
 There are three ways to sign:
 
 #### CBI Maven signing plugin
