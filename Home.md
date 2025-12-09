@@ -90,7 +90,7 @@ Projects that want to build and test on RISC-V architecture can ask for access t
 ### Additional Resources
 
 Each Eclipse Project has access to one Resource Pack for building. For some projects, that may not be enough. Projects sponsored by [Eclipse
-Membership](https://www.eclipse.org/membership/exploreMembership.php) (via Project Lead) have additional resources (like resource packs, dedicated agents or GitHub hosted large runners), based on [membership level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php).
+Members](https://www.eclipse.org/membership/exploreMembership.php) (via Project Lead) have additional resources (like resource packs, dedicated agents or GitHub hosted large runners), based on [membership level](https://www.eclipse.org/membership/become_a_member/membershipTypes.php).
 These additional resources can be allocated to projects. See the [Jenkins wiki page](https://wiki.eclipse.org/Jenkins) :construction: to see how packs translate to Jenkins builds.
 
 -   Some resources are only available to [Enterprise and Strategic
